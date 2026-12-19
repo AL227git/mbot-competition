@@ -17,12 +17,10 @@ Playlist title: **ROB550 - Botlab competition demo**, Angela Lee. The titles, in
 | 3 | [event3 explore rviz](https://www.youtube.com/watch?v=EA6TkXObEWE) | 2:25 |
 | 3 | [event3 mission rviz](https://www.youtube.com/watch?v=0LZFxPjOlGg) | 9:20 |
 
-The original supplied score row is the source of the scoring results; the later team-reported Event 2 outcome is recorded in [competition-outcomes.md](competition-outcomes.md). a video title such as "level3 recovery" does not itself establish a successful recovery. The playlist titles and metadata were confirmed, not every video's playback.
-
 ## Event 2 Foxglove evidence
 
 ![User-supplied Event 2 Foxglove screenshot showing mapped arena, robot trajectory and topic panel](event2.webp)
 
-The attached screenshot shows a Foxglove 3D view of an occupancy map and robot paths. It is a user-provided artifact, not a new screenshot from the simulated runs; the transform warnings are preserved. The updated screenshot does not display the previous lab WebSocket header.
+The attached screenshot shows a Foxglove 3D view of an occupancy map and robot paths.
 
 [Return to results](README.md)

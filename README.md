@@ -6,8 +6,8 @@ Autonomous mobile robot for SLAM, route tracking, AprilTag patrol, global locali
 
 | Challenge | Competition outcome (including later tests) |
 | --- | --- |
-| **Event 1 — Accuracy & speed** | Completed map and return pose; **35.9 s** speed run; 200 accuracy + 100 speed points. |
-| **Event 2 — Factory patrol** | Level 3: completed map and return pose, **four tags in order**, completed the path and recovered after some tries (later physical tests, reported by the team). |
+| **Event 1 — Accuracy & speed** | Completed map and return pose; **35.9 s** speed run|
+| **Event 2 — Factory patrol** | Level 3: completed map and return pose, **four tags in order**, completed the path and recovered after some tries.|
 | **Event 3 — Warehouse** | All four crates stacked automatically on the first try. |
 
 [Later physical outcomes](results/competition-outcomes.md) · [Updated results video](results/results-walkthrough.mp4) · [Playable video gallery](index.html) · [Detailed results](results/README.md) · [Competition rubric](https://rob550-docs.github.io/docs/botlab/checkpoints/competition.html)
@@ -21,8 +21,6 @@ Autonomous mobile robot for SLAM, route tracking, AprilTag patrol, global locali
 | **1 — Accuracy & speed** | [Accuracy](https://www.youtube.com/watch?v=elYZNdMHU1U) · [Speed](https://www.youtube.com/watch?v=tHXxyX-b00Q) | [Accuracy RViz](https://www.youtube.com/watch?v=gLNHjk_BOl8) |
 | **2 — Factory patrol** | [Level 1](https://www.youtube.com/watch?v=Y84ehgit9Pg) · [Level 3 attempt](https://www.youtube.com/watch?v=ZEvIlXlosBc) | [Exploration RViz](https://www.youtube.com/watch?v=sS0fgooiV-w) · [Recovery RViz](https://www.youtube.com/watch?v=xW1OnudoXTU) |
 | **3 — Warehouse** | [Four-crate mission](https://www.youtube.com/watch?v=_a90-Vvi1bE) | [Exploration RViz](https://www.youtube.com/watch?v=EA6TkXObEWE) · [Mission RViz](https://www.youtube.com/watch?v=0LZFxPjOlGg) |
-
-The playlist page and all ten titles were verified previously. Click any video or open the [playable demonstration gallery](index.html) for embedded players. The YouTube clips remain hosted by YouTube.
 
 ### Event 2 map and trajectory
 
