@@ -124,7 +124,7 @@ def warehouse_all(record=True):
             d=next(q for q in boxes[4:] if q.name==b.name)
             final.append({'pair':b.name,'stacked':check_stack(b,d),'height_difference_m':round(b.z-d.z,4),'xy_error_cm':round(distance((b.x,b.y),(d.x,d.y))*100,2)})
         count=sum(x['stacked'] for x in final)
-        s.finish(f'{count}/4 matching stacks verified at final state',{'initial_placement_seed':12,'stack_attempts':outcomes,'final_stacks':final,'stacked_pair_count':count,'full_four_pair_mission_tested':True,'all_four_stacked':count==4})
+        s.finish(f'{count}/4 matching stacks verified at final state',{'initial_placement_seed':12,'stack_attempts':outcomes,'final_stacks':final,'stacked_pair_count':count,'full_four_pair_mission_tested':True,'all_four_stacked':count==4,'rendered_marker_family':'tagCustom48h12','rendered_marker_ids':list(range(1,9)),'marker_source_decode_verified':True,'mission_perception':'ideal robot and crate poses; no camera-decoded control'})
 
 
 class Mapper:

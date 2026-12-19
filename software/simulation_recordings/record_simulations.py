@@ -224,11 +224,13 @@ class Session:
                 d.text((927,103),f'{t:6.1f} s',font=font(42,True),fill='white');d.text((931,157),'SIMULATED TIME',font=font(15),fill='#82d5d6')
                 d.text((927,190),f'X  {p[0]:+.2f} m\nY  {p[1]:+.2f} m\nYaw  {math.degrees(wrap(p[2])):+.0f}°',font=font(23),fill='white',spacing=9)
                 if self.name.startswith('event2'):d.text((927,304),f'Visit order: {", ".join(map(str,tagorder)) or "—"}',font=font(19),fill='#ffcf73')
-                if self.name.startswith('event3'):d.text((927,300),f'Fork: {state[r.lift_adr]*1000:.0f} mm\nHeld: {", ".join(str(k) for k in held) or "none"}',font=font(19),fill='#ffcf73',spacing=4)
+                if self.name.startswith('event3'):
+                    d.text((927,285),f'Fork: {state[r.lift_adr]*1000:.0f} mm\nHeld pair: {", ".join(self.boxes[k].name for k in held) or "none"}',font=font(19),fill='#ffcf73',spacing=4)
+                    d.text((927,337),'Custom48h12 • IDs 1–8',font=font(16,True),fill='#82d5d6')
                 d.text((927,360),('Observed lidar map / path' if self.mapper is not None else 'Measured trajectory'),font=font(18,True),fill='white')
                 d.text((22,660),phase,font=font(22 if len(phase)>65 else 25,True),fill='#ffffff');d.text((927,660),f'{12*self.interval:.2f}× time playback',font=font(16),fill='#b7e4e4')
                 proc.stdin.write(np.asarray(im,dtype=np.uint8).tobytes())
-                if i==0:im.save(out/'thumbnail.png')
+                if i==len(self.snap)-1:im.save(out/'thumbnail.png')
                 if i%200==0:print('render',self.name,i,'/',len(self.snap),flush=True)
         finally:
             proc.stdin.close();rc=proc.wait();renderer.close()

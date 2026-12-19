@@ -23,6 +23,8 @@ Individual selectors: `event1-speed`, `event1-mapping`, `event1` (both), `event2
 
 Outputs: each folder in `results/simulations/` includes summary JSON, measured trajectory CSV, thumbnail and H.264 MP4; the mapping missions also output PGM/YAML grids and color PNGs. Save terminal output as `run.log` if desired. `make_map_preview.py` builds the root README preview from the saved maps and actual trajectories. Event 3's panel uses the reference arena rather than claiming a lidar map. The four recordings use the actual solver clock; video playback may be faster than real time.
 
+The Event 2 world uses the original real Level 1 `sim/worlds/event2.pgm` and its YAML unchanged. Event 2 and Event 3 crate faces use actual Custom48h12 tag textures. The eight source assets are checked into [apriltags/](apriltags); optional regeneration and independent clean-image ID decode: `pip install pupil-apriltags==1.0.4.post11` then `python software/simulation_recordings/generate_apriltags.py`. The mission still uses geometric camera / ideal pose feedback, not the AprilTag decoder. See [verification](apriltags/verification.json). To independently test actual H.264 frames, run `python software/simulation_recordings/verify_rendered_apriltags.py` with pupil-apriltags installed. The recorded frame spot check identified all eight IDs with zero Hamming distance at least once.
+
 | Run | Configuration and measured route / mission time |
 | --- | --- |
 | Speed | Event 1, simulation-only 3 m/s and 16 rad/s drive profile; 6.38 s route |

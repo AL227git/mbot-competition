@@ -1,0 +1,241 @@
+{
+  "method": "Spot check actual H.264 frames from the MuJoCo overview camera, cropped to the 3D arena; independent AprilTag decoder; not mission perception",
+  "detections": [
+    {
+      "phase": "Raise fork with crate 3/4",
+      "approx_video_s": 6.01,
+      "detected": [
+        {
+          "id": 1,
+          "hamming": 0
+        },
+        {
+          "id": 2,
+          "hamming": 0
+        },
+        {
+          "id": 4,
+          "hamming": 0
+        },
+        {
+          "id": 6,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Approach stack alignment 3/4",
+      "approx_video_s": 13.2,
+      "detected": [
+        {
+          "id": 3,
+          "hamming": 0
+        },
+        {
+          "id": 4,
+          "hamming": 0
+        },
+        {
+          "id": 4,
+          "hamming": 0
+        },
+        {
+          "id": 7,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Withdraw fork from stack 3/4",
+      "approx_video_s": 14.61,
+      "detected": [
+        {
+          "id": 3,
+          "hamming": 0
+        },
+        {
+          "id": 3,
+          "hamming": 0
+        },
+        {
+          "id": 4,
+          "hamming": 0
+        },
+        {
+          "id": 4,
+          "hamming": 0
+        },
+        {
+          "id": 7,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Raise fork with crate 1/2",
+      "approx_video_s": 21.98,
+      "detected": [
+        {
+          "id": 2,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Approach stack alignment 1/2",
+      "approx_video_s": 30.2,
+      "detected": [
+        {
+          "id": 2,
+          "hamming": 0
+        },
+        {
+          "id": 2,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Withdraw fork from stack 1/2",
+      "approx_video_s": 31.19,
+      "detected": [
+        {
+          "id": 1,
+          "hamming": 0
+        },
+        {
+          "id": 1,
+          "hamming": 0
+        },
+        {
+          "id": 2,
+          "hamming": 0
+        },
+        {
+          "id": 2,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Raise fork with crate 5/6",
+      "approx_video_s": 38.29,
+      "detected": [
+        {
+          "id": 6,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Approach stack alignment 5/6",
+      "approx_video_s": 45.95,
+      "detected": [
+        {
+          "id": 1,
+          "hamming": 0
+        },
+        {
+          "id": 2,
+          "hamming": 0
+        },
+        {
+          "id": 2,
+          "hamming": 0
+        },
+        {
+          "id": 5,
+          "hamming": 0
+        },
+        {
+          "id": 6,
+          "hamming": 0
+        },
+        {
+          "id": 6,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Withdraw fork from stack 5/6",
+      "approx_video_s": 47.22,
+      "detected": [
+        {
+          "id": 2,
+          "hamming": 0
+        },
+        {
+          "id": 5,
+          "hamming": 1
+        },
+        {
+          "id": 5,
+          "hamming": 0
+        },
+        {
+          "id": 6,
+          "hamming": 0
+        },
+        {
+          "id": 6,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Raise fork with crate 7/8",
+      "approx_video_s": 55.01,
+      "detected": [
+        {
+          "id": 8,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Approach stack alignment 7/8",
+      "approx_video_s": 62.47,
+      "detected": [
+        {
+          "id": 4,
+          "hamming": 0
+        },
+        {
+          "id": 7,
+          "hamming": 0
+        },
+        {
+          "id": 8,
+          "hamming": 0
+        },
+        {
+          "id": 8,
+          "hamming": 0
+        }
+      ]
+    },
+    {
+      "phase": "Withdraw fork from stack 7/8",
+      "approx_video_s": 63.73,
+      "detected": [
+        {
+          "id": 6,
+          "hamming": 2
+        },
+        {
+          "id": 7,
+          "hamming": 0
+        },
+        {
+          "id": 8,
+          "hamming": 0
+        },
+        {
+          "id": 8,
+          "hamming": 0
+        }
+      ]
+    }
+  ]
+}

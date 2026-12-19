@@ -12,11 +12,13 @@ The attachment is a rack-and-pinion lift: the servo rotates the pinion, the vert
 
 ## Parts and fabrication
 
-| Component | Print file | Engineering drawing | CAD preview |
+| Component | Original CAD rendering | Original engineering drawing | Files |
 | --- | --- | --- | --- |
-| Guide rail | [STL](Guide%20Rail%20v7.stl) | [PDF](Guide%20Rail%20v7.pdf) | [PNG](Guide%20Rail.png) |
-| Pinion | [STL](Pinion%20v7.stl) | [PDF](Pinion%20v7.pdf) | [PNG](Pinion.png) |
-| Rack and fork | [STL](Rack%20v7.stl) | [PDF](Rack%20v7.pdf) | [PNG](Rack.png) |
+| Guide rail | ![Guide rail original CAD](Guide%20Rail.png) | [![Guide rail v7 drawing](drawings/guide-rail-v7-drawing.png)](Guide%20Rail%20v7.pdf) | [STL](Guide%20Rail%20v7.stl) · [PDF](Guide%20Rail%20v7.pdf) · [Drawing PNG](drawings/guide-rail-v7-drawing.png) |
+| Pinion | ![Pinion original CAD](Pinion.png) | [![Pinion v7 drawing](drawings/pinion-v7-drawing.png)](Pinion%20v7.pdf) | [STL](Pinion%20v7.stl) · [PDF](Pinion%20v7.pdf) · [Drawing PNG](drawings/pinion-v7-drawing.png) |
+| Rack and fork | ![Rack original CAD](Rack.png) | [![Rack v7 drawing](drawings/rack-v7-drawing.png)](Rack%20v7.pdf) | [STL](Rack%20v7.stl) · [PDF](Rack%20v7.pdf) · [Drawing PNG](drawings/rack-v7-drawing.png) |
+
+The dimensioned drawing PNGs were rasterized at 160 dpi directly from the original PDFs. No dimensions have been fabricated or modified. Use the PDF for full-size dimensioning.
 
 The original [Inventor assembly](Original_MBot.iam) is included. It may require externally referenced Inventor part files not present in the upload. The standalone STLs, drawings and images remain available. Use the drawing dimensions and verify print fit, gear tooth engagement and fasteners on the real robot. Print material, infill, tolerance and fastener sizes were not specified in the supplied archive, so confirm them rather than assuming a particular specification.
 

@@ -2,7 +2,7 @@
 
 [**Watch the complete 10-video competition playlist**](https://youtube.com/playlist?list=PLVaDC46q73qk&si=HM5rCcHni9xN4Y95)
 
-Playlist title: **ROB550 - Botlab competition demo**, Angela Lee. The titles, individual YouTube watch IDs, order and durations below were obtained from the user-supplied playlist page. The videos remain hosted on YouTube; this repository links to them and does not include downloaded copies. Durations are video lengths, not official event times.
+Playlist title: **ROB550 - Botlab competition demo**, Angela Lee. The titles, individual YouTube watch IDs, order and durations below were obtained from the user-supplied playlist page. The videos remain hosted on YouTube; this repository links to them and includes embedded YouTube players in the [demonstration gallery](../index.html), not downloaded copies. Durations are video lengths, not official event times.
 
 | Event | Demonstration | Length |
 | --- | --- | ---: |
@@ -17,7 +17,7 @@ Playlist title: **ROB550 - Botlab competition demo**, Angela Lee. The titles, in
 | 3 | [event3 explore rviz](https://www.youtube.com/watch?v=EA6TkXObEWE) | 2:25 |
 | 3 | [event3 mission rviz](https://www.youtube.com/watch?v=0LZFxPjOlGg) | 9:20 |
 
-The supplied score row is the source of the scoring results; a video title such as "level3 recovery" does not itself establish a successful recovery. The playlist titles and metadata were confirmed, not every video's playback.
+The original supplied score row is the source of the scoring results; the later team-reported Event 2 outcome is recorded in [competition-outcomes.md](competition-outcomes.md). a video title such as "level3 recovery" does not itself establish a successful recovery. The playlist titles and metadata were confirmed, not every video's playback.
 
 ## Event 2 Foxglove evidence
 

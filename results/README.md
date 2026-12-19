@@ -4,16 +4,16 @@
 
 ## Scored competition — Team 12
 
-**1,000 / 1,200 points (83.3%)**
+**Original recorded score: 1,000 / 1,200 points (83.3%)**. Later Event 2 outcome is reported separately and is not rescored.
 
 | Event | Score | Max | Team 12 results |
 | --- | ---: | ---: | --- |
-| Event 1 — accuracy and speed | **300** | 300 | Accuracy 200/200: Excellent map and Excellent return pose. Speed 100/100: **35.9 s**, Excellent return pose. |
-| Event 2 — factory patrol | **300** | 500 | Level 3 entered, Good map, Excellent return pose, two ordered tags, recovery flag 0. No RViz goal, teleop or slam_toolbox assistance recorded. |
+| Event 1 — accuracy and speed | **300** | 300 | Completed map and return pose; speed **35.9 s**; 200 accuracy + 100 speed points. |
+| Event 2 — factory patrol | **300** | 500 | Level 3: completed map and return pose, four tags in order, recovery completed after some tries; completed path in later physical tests (team report). |
 | Event 3 — warehouse | **400** | 400 | **Four crates stacked, automatic control**; first try. |
 | Total | **1,000** | **1,200** | Place/rank not supplied. |
 
-Source: the Team 12 row and scoring column definitions supplied by the user. [Structured score row](competition-score.csv) · [Updated results recap (MP4)](results-walkthrough.mp4). Blank fields (including warehouse pushed-together and overall place) are intentionally preserved as blank, not 0. The rubric is described in the [ROB550 competition rules](https://rob550-docs.github.io/docs/botlab/checkpoints/competition.html). This score row supersedes the earlier pre-competition results in the original source package, including the former one-crate physical test.
+Source: the Team 12 row and scoring column definitions supplied by the user; original row recorded two ordered tags and recovery flag 0. The later team-reported four-tag / recovery completion updates the narrative, not the original points, because no new score was provided. [Structured score row](competition-score.csv) · [Updated results recap (MP4)](results-walkthrough.mp4). Blank fields (including warehouse pushed-together and overall place) are intentionally preserved as blank, not 0. The rubric is described in the [ROB550 competition rules](https://rob550-docs.github.io/docs/botlab/checkpoints/competition.html). This score row supersedes the earlier pre-competition results in the original source package, including the former one-crate physical test.
 
 ### Competition demonstrations
 
@@ -25,7 +25,13 @@ Source: the Team 12 row and scoring column definitions supplied by the user. [St
 | 2 | [Level 1](https://www.youtube.com/watch?v=Y84ehgit9Pg) · [Level 3 attempt](https://www.youtube.com/watch?v=ZEvIlXlosBc) | [Exploration](https://www.youtube.com/watch?v=sS0fgooiV-w) · [Recovery attempt](https://www.youtube.com/watch?v=xW1OnudoXTU) |
 | 3 | [Warehouse mission](https://www.youtube.com/watch?v=_a90-Vvi1bE) | [Exploration](https://www.youtube.com/watch?v=EA6TkXObEWE) · [Mission RViz](https://www.youtube.com/watch?v=0LZFxPjOlGg) |
 
-![Event 2 supplied Foxglove occupancy map and robot trajectory](event2.webp)
+### Actual Event 2 map
+
+| Physical run visualization (team supplied) | Actual Level 1 saved occupancy map used for MuJoCo geometry |
+| --- | --- |
+| ![Event 2 actual Foxglove occupancy and path](event2.webp) | [![Original real Level 1 PGM cropped for preview](event2-reference-map.png)](event2-reference-full.png) |
+
+[Original Event 2 PGM](../software/mbot_ros_labs/sim/worlds/event2.pgm) · [YAML](../software/mbot_ros_labs/sim/worlds/event2.yaml). The screenshot is retained as physical evidence and is not claimed to be the same layout as the Level 1 saved grid.
 
 ## New offline MuJoCo physics runs
 
@@ -36,7 +42,7 @@ All four recordings use actual MuJoCo 3.3.7 dynamics in the supplied arenas. The
 | 1 — Speed | 8 segments, 8 turns: **6.38 s** route, 0.11 cm return error; enhanced simulation drive profile | [MP4](simulations/event1-speed/event1-speed-mujoco.mp4) |
 | 1 — Mapping | **29.58 s** route, 165 lidar scans, 0.70 cm return error | [MP4](simulations/event1-mapping/event1-mapping-mujoco.mp4) |
 | 2 | Map using 850 scans, recover after random placement (seed 12), camera verify tags **1, 3, 5, 7** in order, return 1.79 cm from start | [MP4](simulations/event2/event2-mujoco.mp4) |
-| 3 | **All four matching green/red pairs** lifted, transported and stacked; final height difference 118 mm and XY offsets 0.29–0.40 cm | [MP4](simulations/event3/event3-mujoco.mp4) |
+| 3 | **All four matching green/red pairs** lifted, transported and stacked; final height difference 118 mm and XY offsets 0.29–0.40 cm; actual Custom48h12 marker textures | [MP4](simulations/event3/event3-mujoco.mp4) |
 
 ![MuJoCo-generated map preview with actual trajectories](maps-preview.png)
 

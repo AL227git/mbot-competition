@@ -1,0 +1,63 @@
+{
+  "family": "tagCustom48h12",
+  "generator": "AprilTag 3 via pupil-apriltags 1.0.4.post11",
+  "decode_test": "clean source image, white margin; not a rendered-world camera test",
+  "markers": [
+    {
+      "expected_id": 1,
+      "decoded_ids": [
+        1
+      ],
+      "hamming": 0
+    },
+    {
+      "expected_id": 2,
+      "decoded_ids": [
+        2
+      ],
+      "hamming": 0
+    },
+    {
+      "expected_id": 3,
+      "decoded_ids": [
+        3
+      ],
+      "hamming": 0
+    },
+    {
+      "expected_id": 4,
+      "decoded_ids": [
+        4
+      ],
+      "hamming": 0
+    },
+    {
+      "expected_id": 5,
+      "decoded_ids": [
+        5
+      ],
+      "hamming": 0
+    },
+    {
+      "expected_id": 6,
+      "decoded_ids": [
+        6
+      ],
+      "hamming": 0
+    },
+    {
+      "expected_id": 7,
+      "decoded_ids": [
+        7
+      ],
+      "hamming": 0
+    },
+    {
+      "expected_id": 8,
+      "decoded_ids": [
+        8
+      ],
+      "hamming": 0
+    }
+  ]
+}

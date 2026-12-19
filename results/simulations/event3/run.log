@@ -286,7 +286,20 @@ event3 468.9 4/4 matching stacks verified at final state
  ],
  "stacked_pair_count": 4,
  "full_four_pair_mission_tested": true,
- "all_four_stacked": true
+ "all_four_stacked": true,
+ "rendered_marker_family": "tagCustom48h12",
+ "rendered_marker_ids": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "marker_source_decode_verified": true,
+ "mission_perception": "ideal robot and crate poses; no camera-decoded control"
 }
 Rendering event3 784 frames
 render event3 0 / 784

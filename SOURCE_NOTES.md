@@ -21,3 +21,5 @@ The original documents mention an older source snapshot, and some legacy paths/c
 ## Verification
 
 See `VERIFICATION.txt` for static checks. ROS 2 and Pico SDK were not installed in the packaging environment, and no robot or motor controller was attached. The new isolated MuJoCo harness has run and rendered four model tests; it does not run ROS 2, SLAM, firmware or live hardware. See results/simulations/README.md.
+
+Update: original score row retained; team-reported later Event 2 tests completed the ordered patrol and recovery. Added original real Level 1 map preview, actual PDF rasterizations and genuine Custom48h12 marker textures with source-image decode checks, playback gallery and embedded animated previews.
