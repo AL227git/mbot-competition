@@ -1,0 +1,109 @@
+{
+  "event": "event1-speed",
+  "engine": "MuJoCo 3.3.7",
+  "controller": "offline MuJoCo dynamics; ideal pose feedback; modified drive envelope (not physical hardware rating)",
+  "duration_sim_s": 8.18,
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "end_pose": [
+    -8.059392865442017e-06,
+    -0.0011240493207138112,
+    0.0014191019660862775
+  ],
+  "return_position_error_cm": 0.11,
+  "return_heading_error_deg": 0.08,
+  "wall_contact_control_steps": 0,
+  "phase_log": [
+    {
+      "sim_s": 0.6,
+      "status": "Start high-performance simulated speed run"
+    },
+    {
+      "sim_s": 0.6,
+      "status": "Route segment 1: 0.6096 m"
+    },
+    {
+      "sim_s": 1.02,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 1.3,
+      "status": "Route segment 2: 0.6096 m"
+    },
+    {
+      "sim_s": 1.72,
+      "status": "Turn right 90\u00b0"
+    },
+    {
+      "sim_s": 2.0,
+      "status": "Route segment 3: 0.6096 m"
+    },
+    {
+      "sim_s": 2.42,
+      "status": "Turn right 90\u00b0"
+    },
+    {
+      "sim_s": 2.7,
+      "status": "Route segment 4: 0.6096 m"
+    },
+    {
+      "sim_s": 3.12,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 3.4,
+      "status": "Route segment 5: 0.6096 m"
+    },
+    {
+      "sim_s": 3.82,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 4.1,
+      "status": "Route segment 6: 1.2192 m"
+    },
+    {
+      "sim_s": 4.72,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 5.0,
+      "status": "Route segment 7: 1.8288 m"
+    },
+    {
+      "sim_s": 5.8,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 6.08,
+      "status": "Route segment 8: 1.2192 m"
+    },
+    {
+      "sim_s": 6.7,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 6.98,
+      "status": "Route completed"
+    }
+  ],
+  "completed_forward_segments": 8,
+  "completed_turns": 8,
+  "total_forward_segments": 8,
+  "route_completed": true,
+  "route_time_s": 6.38,
+  "target_route": "supplied competition.yaml relative route",
+  "target_seconds": 10,
+  "target_met": true,
+  "drive_profile": {
+    "max_linear_m_s": 3.0,
+    "max_angular_rad_s": 16.0,
+    "max_linear_accel_m_s2": 32.0,
+    "max_angular_accel_rad_s2": 200.0,
+    "max_push_N": 85.0,
+    "max_turn_Nm": 10.0
+  }
+}

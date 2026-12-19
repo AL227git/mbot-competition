@@ -1,0 +1,112 @@
+{
+  "event": "event1-mapping",
+  "engine": "MuJoCo 3.3.7",
+  "controller": "offline MuJoCo dynamics; ideal pose feedback; modified drive envelope (not physical hardware rating); simulated lidar ray integration",
+  "duration_sim_s": 31.38,
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "end_pose": [
+    0.00035114423599416964,
+    0.007014880650013054,
+    -0.011888481780995686
+  ],
+  "return_position_error_cm": 0.7,
+  "return_heading_error_deg": 0.68,
+  "wall_contact_control_steps": 0,
+  "phase_log": [
+    {
+      "sim_s": 0.6,
+      "status": "Start lidar mapping run"
+    },
+    {
+      "sim_s": 0.6,
+      "status": "Route segment 1: 0.6096 m"
+    },
+    {
+      "sim_s": 2.48,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 3.4,
+      "status": "Route segment 2: 0.6096 m"
+    },
+    {
+      "sim_s": 5.28,
+      "status": "Turn right 90\u00b0"
+    },
+    {
+      "sim_s": 6.2,
+      "status": "Route segment 3: 0.6096 m"
+    },
+    {
+      "sim_s": 8.08,
+      "status": "Turn right 90\u00b0"
+    },
+    {
+      "sim_s": 9.0,
+      "status": "Route segment 4: 0.6096 m"
+    },
+    {
+      "sim_s": 10.88,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 11.8,
+      "status": "Route segment 5: 0.6096 m"
+    },
+    {
+      "sim_s": 13.68,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 14.6,
+      "status": "Route segment 6: 1.2192 m"
+    },
+    {
+      "sim_s": 18.28,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 19.2,
+      "status": "Route segment 7: 1.8288 m"
+    },
+    {
+      "sim_s": 24.66,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 25.58,
+      "status": "Route segment 8: 1.2192 m"
+    },
+    {
+      "sim_s": 29.26,
+      "status": "Turn left 90\u00b0"
+    },
+    {
+      "sim_s": 30.18,
+      "status": "Route completed"
+    }
+  ],
+  "completed_forward_segments": 8,
+  "completed_turns": 8,
+  "total_forward_segments": 8,
+  "route_completed": true,
+  "route_time_s": 29.58,
+  "target_route": "supplied competition.yaml relative route",
+  "target_seconds": 30,
+  "target_met": true,
+  "drive_profile": {
+    "max_linear_m_s": 0.34,
+    "max_angular_rad_s": 2.2,
+    "max_linear_accel_m_s2": 3.0,
+    "max_angular_accel_rad_s2": 20.0,
+    "max_push_N": 12.0,
+    "max_turn_Nm": 1.8
+  },
+  "scan_count": 165,
+  "observed_free_cells": 10895,
+  "observed_occupied_cells": 468
+}

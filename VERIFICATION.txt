@@ -1,0 +1,44 @@
+MBot competition repository packaging verification — updated
+=============================================================
+All 2,386 original file contents compared byte-for-byte with all five
+user-supplied input ZIPs; all identical:
+  mbot_servo_lib-main.zip        17
+  mbot_ros2_ws-main.zip          65
+  hardware.zip                  12
+  mbot_firmware_ros-main.zip   2123
+  mbot_ros_labs-main(1).zip     169
+  TOTAL                        2386
+
+Updated evidence:
+  Team 12 physical competition score: 300 + 300 + 400 = 1000/1200.
+  Ten original YouTube playlist entries: watch IDs, titles, and lengths
+  verified in prior packaging; linked rather than downloaded.
+  User-supplied Event 2 Foxglove screenshot retained.
+  Actual MuJoCo 3.3.7 execution on project-provided arena models:
+    Event 1 speed: 6.38 s route, 8.18 s total, 8 forward segments and 8 turns;
+      increased simulation drive limits; 0.11 cm return error.
+    Event 1 mapping: 29.58 s route, 31.38 s total, 165 observed lidar scans,
+      0.70 cm return error.
+    Event 2: 348.20 s total, 850 scans, four mapped tags, seed 12 random
+      relocation, lidar registration, tags 1,3,5,7 detected in order,
+      returned to start within 1.79 cm.
+    Event 3: 470.08 s total, all four matching stacks simultaneously
+      verified at end using height, center offset and upright checks.
+    All four runs: zero wall-contact control samples.
+  Four simulator MP4 files (solver clock visible), trajectory CSVs,
+  console logs, JSON summaries, two observed occupancy maps and tag centers.
+  Updated map preview created from observed maps and measured trajectories;
+  original ROS map preview retained separately.
+  Updated results walkthrough; hardware assembly and software setup retained.
+  All seven MP4s verified H.264 / yuv420p / 1280×720; sampled final images
+  inspected for the simulator tests.
+  New Python source syntax and links in updated Markdown verified.
+  Earlier verification: ROS package manifests and shell helpers parsed.
+
+Not performed:
+  ROS/Pico compilation, ROS SLAM, end-to-end original ROS competition
+  missions, physical hardware tests, or official scoring.
+  Offline tests use idealized pose/camera/odometry feedback. Event 1
+  uses simulation-only drive profiles; Event 2 uses a reference-map scout
+  route and scan-to-observed-map recovery, not SLAM; Event 3 uses ideal
+  crate/robot poses but full MuJoCo contacts and lift physics.

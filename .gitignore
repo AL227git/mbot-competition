@@ -1,0 +1,15 @@
+# Local generated outputs
+**/build/
+**/install/
+**/log/
+**/__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+# Upstream checkouts fetched separately by software/scripts/fetch_dependencies.sh
+/software/mbot_ros2_ws/camera_ros/
+/software/mbot_ros2_ws/sllidar_ros2/
+/software/mbot_servo_lib/lib/DynamixelSDK/
+
+# Offline simulator virtual environment
+/.venv/

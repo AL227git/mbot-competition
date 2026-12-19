@@ -1,0 +1,131 @@
+{
+  "event": "event2",
+  "engine": "MuJoCo 3.3.7",
+  "controller": "offline MuJoCo; reference-map scout route with ideal pose for mapping; lidar occupancy integration; tag optical pose mapping; global scan registration; ideal relative odometry after relocation; planned against observed map",
+  "duration_sim_s": 348.2,
+  "start_pose": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "end_pose": [
+    0.017091880174723014,
+    0.005173644868986331,
+    0.009294886254976561
+  ],
+  "return_position_error_cm": 1.79,
+  "return_heading_error_deg": 0.53,
+  "wall_contact_control_steps": 0,
+  "phase_log": [
+    {
+      "sim_s": 0.6,
+      "status": "Mapping phase: lidar scan integration and camera tag survey"
+    },
+    {
+      "sim_s": 0.6,
+      "status": "Explore and map worksite tag 1"
+    },
+    {
+      "sim_s": 24.56,
+      "status": "Explore and map worksite tag 3"
+    },
+    {
+      "sim_s": 49.84,
+      "status": "Explore and map worksite tag 5"
+    },
+    {
+      "sim_s": 73.92,
+      "status": "Explore and map worksite tag 7"
+    },
+    {
+      "sim_s": 106.88,
+      "status": "Mapping phase: return to start and save occupancy"
+    },
+    {
+      "sim_s": 170.48,
+      "status": "Random placement (seed 12); prior global pose discarded"
+    },
+    {
+      "sim_s": 170.8,
+      "status": "Global recovery: register lidar scan to saved map"
+    },
+    {
+      "sim_s": 170.8,
+      "status": "Recovered pose; error 0.0 cm / 0.4 deg"
+    },
+    {
+      "sim_s": 171.6,
+      "status": "Patrol: navigate to mapped tag 1"
+    },
+    {
+      "sim_s": 180.2,
+      "status": "Camera verified tag 1; rotate 360\u00b0"
+    },
+    {
+      "sim_s": 193.0,
+      "status": "Patrol: navigate to mapped tag 3"
+    },
+    {
+      "sim_s": 205.88,
+      "status": "Camera verified tag 3; rotate 360\u00b0"
+    },
+    {
+      "sim_s": 218.68,
+      "status": "Patrol: navigate to mapped tag 5"
+    },
+    {
+      "sim_s": 233.8,
+      "status": "Camera verified tag 5; rotate 360\u00b0"
+    },
+    {
+      "sim_s": 246.6,
+      "status": "Patrol: navigate to mapped tag 7"
+    },
+    {
+      "sim_s": 270.6,
+      "status": "Camera verified tag 7; rotate 360\u00b0"
+    },
+    {
+      "sim_s": 283.4,
+      "status": "Patrol: return to original start using saved map"
+    },
+    {
+      "sim_s": 347.0,
+      "status": "Map, recovery, ordered patrol and return complete"
+    }
+  ],
+  "mapping_returned_to_start": true,
+  "mapped_tag_ids": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "placement_seed": 12,
+  "random_pose_ground_truth": [
+    1.33,
+    -0.009999999999999787,
+    2.807031526513578
+  ],
+  "recovered_pose_estimate": [
+    1.33,
+    -0.010000000000000248,
+    2.814343418840856
+  ],
+  "recovery_position_error_cm": 0.0,
+  "recovery_heading_error_deg": 0.419,
+  "scan_registration_score": 3.435039742284945e-05,
+  "tags_observed_in_order": [
+    1,
+    3,
+    5,
+    7
+  ],
+  "tags_not_completed": [],
+  "returned_to_start": true,
+  "full_mission_completed": true,
+  "SLAM_or_recovery_tested": "scan-matching recovery; not SLAM",
+  "scan_count": 850,
+  "observed_free_cells": 11002,
+  "observed_occupied_cells": 891
+}

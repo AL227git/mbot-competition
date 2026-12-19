@@ -1,0 +1,19 @@
+/**:
+    ros__parameters:
+        image_transport: raw
+        family: Custom48h12
+        # Any ID of the family (0-42210). m: 0.6 x the printed width (the 90 mm tags; launch arg
+        # tag_width sets it). The small nested tags (10 in 1, 20 in 2, ...) get this size too, so
+        # their poses are wrong: nothing uses them (tag_mapper drops them).
+        size: 0.054
+        max_hamming: 0
+
+        detector:
+            threads: 1
+            decimate: 4.0
+            blur: 0.0
+            refine: True
+            sharpening: 0.25
+            debug: False
+
+        pose_estimation_method: "pnp"

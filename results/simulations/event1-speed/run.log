@@ -1,0 +1,146 @@
+event1-speed 0.6 Start high-performance simulated speed run
+event1-speed 0.6 Route segment 1: 0.6096 m
+segment seconds 0.42 pose 0.6110568720019188 1.3470127250219818e-05 -2.7646655169589936e-06
+event1-speed 1.0 Turn left 90°
+segment seconds 0.28 pose 0.6109175651145596 8.83314139900428e-06 1.5722822725827617
+event1-speed 1.3 Route segment 2: 0.6096 m
+segment seconds 0.42 pose 0.6096147099866501 0.6110566749605061 1.5706323557240958
+event1-speed 1.7 Turn right 90°
+segment seconds 0.28 pose 0.6096082758348372 0.6109163908071481 -0.0014881287925978077
+event1-speed 2.0 Route segment 3: 0.6096 m
+segment seconds 0.42 pose 1.2206566418681566 0.6096416235384273 0.00015830625945934465
+event1-speed 2.4 Turn right 90°
+segment seconds 0.28 pose 1.2205163659134695 0.6096480305954347 -1.5722862758645493
+event1-speed 2.7 Route segment 4: 0.6096 m
+segment seconds 0.42 pose 1.219241620585314 -0.0014581731750077792 -1.5706380938304412
+event1-speed 3.1 Turn left 90°
+segment seconds 0.28 pose 1.2192369693188339 -0.0013187266797910343 0.0014850003799796831
+event1-speed 3.4 Route segment 5: 0.6096 m
+segment seconds 0.42 pose 1.8302559094309994 -1.473545357261962e-05 -0.00016408355431699336
+event1-speed 3.8 Turn left 90°
+segment seconds 0.28 pose 1.830116707000464 -1.9358164563480803e-05 1.5722832195172565
+event1-speed 4.1 Route segment 6: 1.2192 m
+segment seconds 0.62 pose 1.8287990808051067 1.2204446850137225 1.570733434663107
+event1-speed 4.7 Turn left 90°
+segment seconds 0.28 pose 1.8288036985960594 1.2203274497178993 -3.1401061782797854
+event1-speed 5.0 Route segment 7: 1.8288 m
+segment seconds 0.8 pose -0.0017874508825799378 1.2191907277582026 3.141572196196632
+event1-speed 5.8 Turn left 90°
+segment seconds 0.28 pose -0.0016143959234568713 1.2191953198110952 -1.5693096929535646
+event1-speed 6.1 Route segment 8: 1.2192 m
+segment seconds 0.62 pose -3.0064737519105825e-06 -0.0012461314358578762 -1.5708816356095705
+event1-speed 6.7 Turn left 90°
+segment seconds 0.28 pose -7.622626124919245e-06 -0.0011287470881317732 0.0014866088163622885
+event1-speed 7.0 Route completed
+{
+ "event": "event1-speed",
+ "engine": "MuJoCo 3.3.7",
+ "controller": "offline MuJoCo dynamics; ideal pose feedback; modified drive envelope (not physical hardware rating)",
+ "duration_sim_s": 8.18,
+ "start_pose": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "end_pose": [
+  -8.059392865442017e-06,
+  -0.0011240493207138112,
+  0.0014191019660862775
+ ],
+ "return_position_error_cm": 0.11,
+ "return_heading_error_deg": 0.08,
+ "wall_contact_control_steps": 0,
+ "phase_log": [
+  {
+   "sim_s": 0.6,
+   "status": "Start high-performance simulated speed run"
+  },
+  {
+   "sim_s": 0.6,
+   "status": "Route segment 1: 0.6096 m"
+  },
+  {
+   "sim_s": 1.02,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 1.3,
+   "status": "Route segment 2: 0.6096 m"
+  },
+  {
+   "sim_s": 1.72,
+   "status": "Turn right 90\u00b0"
+  },
+  {
+   "sim_s": 2.0,
+   "status": "Route segment 3: 0.6096 m"
+  },
+  {
+   "sim_s": 2.42,
+   "status": "Turn right 90\u00b0"
+  },
+  {
+   "sim_s": 2.7,
+   "status": "Route segment 4: 0.6096 m"
+  },
+  {
+   "sim_s": 3.12,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 3.4,
+   "status": "Route segment 5: 0.6096 m"
+  },
+  {
+   "sim_s": 3.82,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 4.1,
+   "status": "Route segment 6: 1.2192 m"
+  },
+  {
+   "sim_s": 4.72,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 5.0,
+   "status": "Route segment 7: 1.8288 m"
+  },
+  {
+   "sim_s": 5.8,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 6.08,
+   "status": "Route segment 8: 1.2192 m"
+  },
+  {
+   "sim_s": 6.7,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 6.98,
+   "status": "Route completed"
+  }
+ ],
+ "completed_forward_segments": 8,
+ "completed_turns": 8,
+ "total_forward_segments": 8,
+ "route_completed": true,
+ "route_time_s": 6.38,
+ "target_route": "supplied competition.yaml relative route",
+ "target_seconds": 10,
+ "target_met": true,
+ "drive_profile": {
+  "max_linear_m_s": 3.0,
+  "max_angular_rad_s": 16.0,
+  "max_linear_accel_m_s2": 32.0,
+  "max_angular_accel_rad_s2": 200.0,
+  "max_push_N": 85.0,
+  "max_turn_Nm": 10.0
+ }
+}
+Rendering event1-speed 82 frames
+render event1-speed 0 / 82
+Saved /workspace/scratch/9fe535db75c9/mbot-competition/results/simulations/event1-speed/event1-speed-mujoco.mp4

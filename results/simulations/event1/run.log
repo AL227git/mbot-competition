@@ -1,0 +1,116 @@
+event1 0.6 Follow route segment 1: 0.6096 m
+event1 4.3 Turn left 90°
+event1 6.5 Follow route segment 2: 0.6096 m
+event1 10.2 Turn right 90°
+event1 12.4 Follow route segment 3: 0.6096 m
+event1 16.1 Turn right 90°
+event1 18.3 Follow route segment 4: 0.6096 m
+event1 22.0 Turn left 90°
+event1 24.2 Follow route segment 5: 0.6096 m
+event1 27.9 Turn left 90°
+event1 30.1 Follow route segment 6: 1.2192 m
+event1 35.8 Turn left 90°
+event1 38.1 Follow route segment 7: 1.8288 m
+event1 45.8 Turn left 90°
+event1 48.1 Follow route segment 8: 1.2192 m
+event1 53.8 Turn left 90°
+event1 56.0 Route completed
+{
+ "event": "event1",
+ "engine": "MuJoCo 3.3.7",
+ "controller": "offline ground-truth pose feedback and high-level known-map planning; no ROS or SLAM",
+ "duration_sim_s": 57.24,
+ "start_pose": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "end_pose": [
+  5.835395785986643e-05,
+  0.00870513161323794,
+  -0.016214082823373024
+ ],
+ "return_position_error_cm": 0.87,
+ "return_heading_error_deg": 0.93,
+ "wall_contact_control_steps": 0,
+ "phase_log": [
+  {
+   "sim_s": 0.6,
+   "status": "Follow route segment 1: 0.6096 m"
+  },
+  {
+   "sim_s": 4.28,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 6.52,
+   "status": "Follow route segment 2: 0.6096 m"
+  },
+  {
+   "sim_s": 10.2,
+   "status": "Turn right 90\u00b0"
+  },
+  {
+   "sim_s": 12.4,
+   "status": "Follow route segment 3: 0.6096 m"
+  },
+  {
+   "sim_s": 16.08,
+   "status": "Turn right 90\u00b0"
+  },
+  {
+   "sim_s": 18.32,
+   "status": "Follow route segment 4: 0.6096 m"
+  },
+  {
+   "sim_s": 22.0,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 24.2,
+   "status": "Follow route segment 5: 0.6096 m"
+  },
+  {
+   "sim_s": 27.88,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 30.12,
+   "status": "Follow route segment 6: 1.2192 m"
+  },
+  {
+   "sim_s": 35.84,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 38.08,
+   "status": "Follow route segment 7: 1.8288 m"
+  },
+  {
+   "sim_s": 45.84,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 48.08,
+   "status": "Follow route segment 8: 1.2192 m"
+  },
+  {
+   "sim_s": 53.8,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 56.04,
+   "status": "Route completed"
+  }
+ ],
+ "completed_forward_segments": 8,
+ "total_forward_segments": 8,
+ "route_completed": true,
+ "route_time_s": 55.44,
+ "target_route": "supplied competition.yaml relative route"
+}
+Rendering event1 478 frames
+render event1 0 / 478
+render event1 200 / 478
+render event1 400 / 478
+Saved /workspace/scratch/9fe535db75c9/mbot-competition/results/simulations/event1/event1-mujoco.mp4

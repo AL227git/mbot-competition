@@ -1,0 +1,9 @@
+event,environment,mode,trial_count,time_min_s,time_max_s,error_min_cm,error_max_cm,heading_max_deg,notes
+1,physical,"0.2 m/s; 0.79 rad/s",,52.7,52.7,,,,"Accuracy speeds"
+1,physical,"0.3 m/s; 1.2 rad/s",,40.4,40.4,0.5,0.5,,"Reported Dec 15; about 1 cm past corners"
+1,physical,"0.4 m/s; 1.6 rad/s",,36,37,3,5,,"Weaving; nearly hit a wall"
+1,simulation,accuracy,11,49,59,0.9,2.4,3,"11/11; heading strictly under 3 degrees"
+2,simulation,exploration and patrol,,250,250,2,2,,"Approximate"
+2,simulation,recovery patrol,6,108,124,,,,"Six random starts"
+3,physical,pick and stack,1,,,,,,"One successful physical stacking on Dec 14; not full mission"
+3,simulation,full mission,,,,,,,"Run reported; score and final crate count not supplied"

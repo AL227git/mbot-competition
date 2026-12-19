@@ -1,0 +1,296 @@
+event3 0.6 Find green 3/4; match red 3/4
+event3 0.6 Navigate to green 3/4 pickup side
+event3 37.7 Insert fork into pallet 3/4
+event3 41.7 Raise fork with crate 3/4
+event3 47.1 Lifted 3/4; reverse from bay
+event3 50.3 Transport 3/4 toward matching red crate
+event3 93.4 Approach stack alignment 3/4
+before lower 3/4 green 1.9389024517501698 1.23969751849379 0.1316486493439268 red 1.9418 1.24 -4.372008969737496e-06
+event3 102.6 Lower onto matching red crate 3/4
+event3 103.6 Withdraw fork from stack 3/4
+event3 113.2 Stack 3/4 achieved
+event3 113.2 Find green 1/2; match red 1/2
+event3 113.2 Navigate to green 1/2 pickup side
+event3 152.8 Insert fork into pallet 1/2
+event3 156.7 Raise fork with crate 1/2
+event3 162.1 Lifted 1/2; reverse from bay
+event3 165.3 Transport 1/2 toward matching red crate
+event3 215.8 Approach stack alignment 1/2
+before lower 1/2 green 0.9663303816281136 1.2397216677399274 0.13164657339098204 red 0.9635 1.24 -4.372008969737489e-06
+event3 222.0 Lower onto matching red crate 1/2
+event3 223.0 Withdraw fork from stack 1/2
+event3 232.6 Stack 1/2 achieved
+event3 232.6 Find green 5/6; match red 5/6
+event3 232.6 Navigate to green 5/6 pickup side
+event3 270.2 Insert fork into pallet 5/6
+event3 274.1 Raise fork with crate 5/6
+event3 279.5 Lifted 5/6; reverse from bay
+event3 282.7 Transport 5/6 toward matching red crate
+event3 329.2 Approach stack alignment 5/6
+before lower 5/6 green 1.088533364378872 1.9032371731724103 0.13164602809111844 red 1.0884 1.9061 -4.3720089697374816e-06
+event3 337.5 Lower onto matching red crate 5/6
+event3 338.4 Withdraw fork from stack 5/6
+event3 348.0 Stack 5/6 achieved
+event3 348.0 Find green 7/8; match red 7/8
+event3 348.0 Navigate to green 7/8 pickup side
+event3 390.5 Insert fork into pallet 7/8
+event3 394.5 Raise fork with crate 7/8
+event3 399.9 Lifted 7/8; reverse from bay
+event3 403.1 Transport 7/8 toward matching red crate
+event3 448.2 Approach stack alignment 7/8
+before lower 7/8 green 1.816695897929213 1.903176567116153 0.13164237818764268 red 1.8169 1.9061 -4.37200896973752e-06
+event3 456.3 Lower onto matching red crate 7/8
+event3 457.2 Withdraw fork from stack 7/8
+event3 466.9 Stack 7/8 achieved
+event3 468.9 4/4 matching stacks verified at final state
+{
+ "event": "event3",
+ "engine": "MuJoCo 3.3.7",
+ "controller": "offline ground-truth pose feedback and high-level known-map planning; no ROS or SLAM",
+ "duration_sim_s": 470.08,
+ "start_pose": [
+  1.423115595847322,
+  0.546774171471768,
+  1.0455878271324153
+ ],
+ "end_pose": [
+  1.81672168555255,
+  1.55888357097412,
+  1.584720648539814
+ ],
+ "return_position_error_cm": 108.6,
+ "return_heading_error_deg": 30.89,
+ "wall_contact_control_steps": 0,
+ "phase_log": [
+  {
+   "sim_s": 0.6,
+   "status": "Find green 3/4; match red 3/4"
+  },
+  {
+   "sim_s": 0.6,
+   "status": "Navigate to green 3/4 pickup side"
+  },
+  {
+   "sim_s": 37.72,
+   "status": "Insert fork into pallet 3/4"
+  },
+  {
+   "sim_s": 41.68,
+   "status": "Raise fork with crate 3/4"
+  },
+  {
+   "sim_s": 47.12,
+   "status": "Lifted 3/4; reverse from bay"
+  },
+  {
+   "sim_s": 50.28,
+   "status": "Transport 3/4 toward matching red crate"
+  },
+  {
+   "sim_s": 93.44,
+   "status": "Approach stack alignment 3/4"
+  },
+  {
+   "sim_s": 102.64,
+   "status": "Lower onto matching red crate 3/4"
+  },
+  {
+   "sim_s": 103.56,
+   "status": "Withdraw fork from stack 3/4"
+  },
+  {
+   "sim_s": 113.2,
+   "status": "Stack 3/4 achieved"
+  },
+  {
+   "sim_s": 113.2,
+   "status": "Find green 1/2; match red 1/2"
+  },
+  {
+   "sim_s": 113.2,
+   "status": "Navigate to green 1/2 pickup side"
+  },
+  {
+   "sim_s": 152.8,
+   "status": "Insert fork into pallet 1/2"
+  },
+  {
+   "sim_s": 156.68,
+   "status": "Raise fork with crate 1/2"
+  },
+  {
+   "sim_s": 162.12,
+   "status": "Lifted 1/2; reverse from bay"
+  },
+  {
+   "sim_s": 165.28,
+   "status": "Transport 1/2 toward matching red crate"
+  },
+  {
+   "sim_s": 215.84,
+   "status": "Approach stack alignment 1/2"
+  },
+  {
+   "sim_s": 222.04,
+   "status": "Lower onto matching red crate 1/2"
+  },
+  {
+   "sim_s": 222.96,
+   "status": "Withdraw fork from stack 1/2"
+  },
+  {
+   "sim_s": 232.6,
+   "status": "Stack 1/2 achieved"
+  },
+  {
+   "sim_s": 232.6,
+   "status": "Find green 5/6; match red 5/6"
+  },
+  {
+   "sim_s": 232.6,
+   "status": "Navigate to green 5/6 pickup side"
+  },
+  {
+   "sim_s": 270.2,
+   "status": "Insert fork into pallet 5/6"
+  },
+  {
+   "sim_s": 274.08,
+   "status": "Raise fork with crate 5/6"
+  },
+  {
+   "sim_s": 279.52,
+   "status": "Lifted 5/6; reverse from bay"
+  },
+  {
+   "sim_s": 282.68,
+   "status": "Transport 5/6 toward matching red crate"
+  },
+  {
+   "sim_s": 329.24,
+   "status": "Approach stack alignment 5/6"
+  },
+  {
+   "sim_s": 337.48,
+   "status": "Lower onto matching red crate 5/6"
+  },
+  {
+   "sim_s": 338.4,
+   "status": "Withdraw fork from stack 5/6"
+  },
+  {
+   "sim_s": 348.04,
+   "status": "Stack 5/6 achieved"
+  },
+  {
+   "sim_s": 348.04,
+   "status": "Find green 7/8; match red 7/8"
+  },
+  {
+   "sim_s": 348.04,
+   "status": "Navigate to green 7/8 pickup side"
+  },
+  {
+   "sim_s": 390.52,
+   "status": "Insert fork into pallet 7/8"
+  },
+  {
+   "sim_s": 394.48,
+   "status": "Raise fork with crate 7/8"
+  },
+  {
+   "sim_s": 399.92,
+   "status": "Lifted 7/8; reverse from bay"
+  },
+  {
+   "sim_s": 403.08,
+   "status": "Transport 7/8 toward matching red crate"
+  },
+  {
+   "sim_s": 448.16,
+   "status": "Approach stack alignment 7/8"
+  },
+  {
+   "sim_s": 456.32,
+   "status": "Lower onto matching red crate 7/8"
+  },
+  {
+   "sim_s": 457.24,
+   "status": "Withdraw fork from stack 7/8"
+  },
+  {
+   "sim_s": 466.88,
+   "status": "Stack 7/8 achieved"
+  },
+  {
+   "sim_s": 468.88,
+   "status": "4/4 matching stacks verified at final state"
+  }
+ ],
+ "initial_placement_seed": 12,
+ "stack_attempts": [
+  {
+   "pair": "3/4",
+   "pickup": true,
+   "stacked": true,
+   "height_difference_m": 0.118,
+   "xy_error_cm": 0.4
+  },
+  {
+   "pair": "1/2",
+   "pickup": true,
+   "stacked": true,
+   "height_difference_m": 0.118,
+   "xy_error_cm": 0.39
+  },
+  {
+   "pair": "5/6",
+   "pickup": true,
+   "stacked": true,
+   "height_difference_m": 0.118,
+   "xy_error_cm": 0.29
+  },
+  {
+   "pair": "7/8",
+   "pickup": true,
+   "stacked": true,
+   "height_difference_m": 0.118,
+   "xy_error_cm": 0.39
+  }
+ ],
+ "final_stacks": [
+  {
+   "pair": "1/2",
+   "stacked": true,
+   "height_difference_m": 0.118,
+   "xy_error_cm": 0.39
+  },
+  {
+   "pair": "3/4",
+   "stacked": true,
+   "height_difference_m": 0.118,
+   "xy_error_cm": 0.4
+  },
+  {
+   "pair": "5/6",
+   "stacked": true,
+   "height_difference_m": 0.118,
+   "xy_error_cm": 0.29
+  },
+  {
+   "pair": "7/8",
+   "stacked": true,
+   "height_difference_m": 0.118,
+   "xy_error_cm": 0.39
+  }
+ ],
+ "stacked_pair_count": 4,
+ "full_four_pair_mission_tested": true,
+ "all_four_stacked": true
+}
+Rendering event3 784 frames
+render event3 0 / 784
+render event3 200 / 784
+render event3 400 / 784
+render event3 600 / 784
+Saved /workspace/scratch/9fe535db75c9/mbot-competition/results/simulations/event3/event3-mujoco.mp4

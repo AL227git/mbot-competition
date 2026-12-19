@@ -1,0 +1,150 @@
+event1-mapping 0.6 Start lidar mapping run
+event1-mapping 0.6 Route segment 1: 0.6096 m
+segment seconds 1.88 pose 0.6011695482331613 4.3756266769898085e-07 5.077039045412409e-05
+event1-mapping 2.5 Turn left 90°
+segment seconds 0.92 pose 0.6021065067782855 2.3378765667908497e-06 1.5589947970953588
+event1-mapping 3.4 Route segment 2: 0.6096 m
+segment seconds 1.88 pose 0.6089113916518194 0.6011606294088617 1.5663708365810967
+event1-mapping 5.3 Turn right 90°
+segment seconds 0.92 pose 0.608918431727057 0.6021015913723086 0.011617528350317674
+event1-mapping 6.2 Route segment 3: 0.6096 m
+segment seconds 1.88 pose 1.2105960738723307 0.6089115407069186 0.004541285701205361
+event1-mapping 8.1 Turn right 90°
+segment seconds 0.92 pose 1.2115803696114795 0.6089134117273584 -1.558677520385036
+event1-mapping 9.0 Route segment 4: 0.6096 m
+segment seconds 1.88 pose 1.2185008241837592 0.008275792151740742 -1.5662043706616324
+event1-mapping 10.9 Turn left 90°
+segment seconds 0.92 pose 1.2185068820807423 0.007379749765420132 -0.011611141429451237
+event1-mapping 11.8 Route segment 5: 0.6096 m
+segment seconds 1.88 pose 1.82019395578296 0.0006780489544223954 -0.0043656728354650514
+event1-mapping 13.7 Turn left 90°
+segment seconds 0.92 pose 1.8211772936070294 0.0006755413117098596 1.5586882527089407
+event1-mapping 14.6 Route segment 6: 1.2192 m
+segment seconds 3.68 pose 1.8284567639445068 1.2115221628541992 1.568636175256555
+event1-mapping 18.3 Turn left 90°
+segment seconds 0.92 pose 1.828457265281684 1.212270225483896 3.129637800586614
+event1-mapping 19.2 Route segment 7: 1.8288 m
+segment seconds 5.46 pose 0.008831269347017508 1.21899191164794 3.1402868080239124
+event1-mapping 24.7 Turn left 90°
+segment seconds 0.92 pose 0.00778822633453104 1.2189911171408607 -1.5826882296838491
+event1-mapping 25.6 Route segment 8: 1.2192 m
+segment seconds 3.68 pose 0.000351282094026712 0.0077966391789610805 -1.5730112138297685
+event1-mapping 29.3 Turn left 90°
+segment seconds 0.92 pose 0.00035076353500845293 0.007019746976164105 -0.011958472578105695
+event1-mapping 30.2 Route completed
+{
+ "event": "event1-mapping",
+ "engine": "MuJoCo 3.3.7",
+ "controller": "offline MuJoCo dynamics; ideal pose feedback; modified drive envelope (not physical hardware rating); simulated lidar ray integration",
+ "duration_sim_s": 31.38,
+ "start_pose": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "end_pose": [
+  0.00035114423599416964,
+  0.007014880650013054,
+  -0.011888481780995686
+ ],
+ "return_position_error_cm": 0.7,
+ "return_heading_error_deg": 0.68,
+ "wall_contact_control_steps": 0,
+ "phase_log": [
+  {
+   "sim_s": 0.6,
+   "status": "Start lidar mapping run"
+  },
+  {
+   "sim_s": 0.6,
+   "status": "Route segment 1: 0.6096 m"
+  },
+  {
+   "sim_s": 2.48,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 3.4,
+   "status": "Route segment 2: 0.6096 m"
+  },
+  {
+   "sim_s": 5.28,
+   "status": "Turn right 90\u00b0"
+  },
+  {
+   "sim_s": 6.2,
+   "status": "Route segment 3: 0.6096 m"
+  },
+  {
+   "sim_s": 8.08,
+   "status": "Turn right 90\u00b0"
+  },
+  {
+   "sim_s": 9.0,
+   "status": "Route segment 4: 0.6096 m"
+  },
+  {
+   "sim_s": 10.88,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 11.8,
+   "status": "Route segment 5: 0.6096 m"
+  },
+  {
+   "sim_s": 13.68,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 14.6,
+   "status": "Route segment 6: 1.2192 m"
+  },
+  {
+   "sim_s": 18.28,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 19.2,
+   "status": "Route segment 7: 1.8288 m"
+  },
+  {
+   "sim_s": 24.66,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 25.58,
+   "status": "Route segment 8: 1.2192 m"
+  },
+  {
+   "sim_s": 29.26,
+   "status": "Turn left 90\u00b0"
+  },
+  {
+   "sim_s": 30.18,
+   "status": "Route completed"
+  }
+ ],
+ "completed_forward_segments": 8,
+ "completed_turns": 8,
+ "total_forward_segments": 8,
+ "route_completed": true,
+ "route_time_s": 29.58,
+ "target_route": "supplied competition.yaml relative route",
+ "target_seconds": 30,
+ "target_met": true,
+ "drive_profile": {
+  "max_linear_m_s": 0.34,
+  "max_angular_rad_s": 2.2,
+  "max_linear_accel_m_s2": 3.0,
+  "max_angular_accel_rad_s2": 20.0,
+  "max_push_N": 12.0,
+  "max_turn_Nm": 1.8
+ },
+ "scan_count": 165,
+ "observed_free_cells": 10895,
+ "observed_occupied_cells": 468
+}
+Rendering event1-mapping 314 frames
+render event1-mapping 0 / 314
+render event1-mapping 200 / 314
+Saved /workspace/scratch/9fe535db75c9/mbot-competition/results/simulations/event1-mapping/event1-mapping-mujoco.mp4
