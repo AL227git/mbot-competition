@@ -1,4 +1,4 @@
-# MBot | ROB550 Botlab Competition
+# MBot | ROB550 Botlab Competition (Group 12)
 
 Autonomous mobile robot for SLAM, route tracking, AprilTag patrol, global localization and warehouse crate handling. Raspberry Pi 5 · Raspberry Pi Pico (RP2040) · ROS 2 Jazzy · Ubuntu 24.04.
 
@@ -140,3 +140,12 @@ git commit -m "Consolidate MBot competition hardware and software"
 ```
 
 Create an empty GitHub repository under your own account, add its URL as `origin`, and push `main`. Use a private repository first if redistribution or recorded-data permissions are uncertain. The ZIP does not contain a configured GitHub remote.
+
+## License
+
+Original software contributions by ROB550 Botlab Team 12
+are released under the [MIT License](LICENSE).
+
+University-provided software, third-party libraries, firmware,
+hardware designs, and other assets retain their applicable
+original licenses and copyright notices.
