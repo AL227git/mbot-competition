@@ -69,3 +69,5 @@ Latest revision — playable media, supplied maps and component drawings:
     GitHub README video/iframe elements may be sanitized; GIFs and local
     HTML gallery included as fallback. YouTube embedding depends on host.
   All 2,386 original source files byte-identical once again.
+
+Event 2 screenshot update: event2.webp replaced byte-for-byte with the new team-provided 1182 × 933 WebP (65,034 bytes); README and results video use this updated image. The original Level 1 reference PGM and simulator data are unchanged.

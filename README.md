@@ -2,20 +2,15 @@
 
 Autonomous mobile robot for SLAM, route tracking, AprilTag patrol, global localization and warehouse crate handling. Raspberry Pi 5 · Raspberry Pi Pico (RP2040) · ROS 2 Jazzy · Ubuntu 24.04.
 
-## Results — Team 12
+## Results
 
-**Recorded score: 1,000 / 1,200 points (83.3%)** — original supplied score row. Later Event 2 successes are reported below; no revised points or place were supplied.
+| Challenge | Competition outcome (including later tests) |
+| --- | --- |
+| **Event 1 — Accuracy & speed** | Completed map and return pose; **35.9 s** speed run; 200 accuracy + 100 speed points. |
+| **Event 2 — Factory patrol** | Level 3: completed map and return pose, **four tags in order**, completed the path and recovered after some tries (later physical tests, reported by the team). |
+| **Event 3 — Warehouse** | All four crates stacked automatically on the first try. |
 
-| Challenge | Score | Competition outcome (including later tests) |
-| --- | ---: | --- |
-| **Event 1 — Accuracy & speed** | **300 / 300** | Completed map and return pose; **35.9 s** speed run; 200 accuracy + 100 speed points. |
-| **Event 2 — Factory patrol** | **300 / 500** | Level 3: completed map and return pose, **four tags in order**, completed the path and recovered after some tries (later physical tests, reported by the team). |
-| **Event 3 — Warehouse** | **400 / 400** | All four crates stacked automatically on the first try. |
-| **Total** | **1,000 / 1,200** | Original score row; later Event 2 outcomes are not rescored. |
-
-[Original score data (CSV)](results/competition-score.csv) · [Later physical outcomes](results/competition-outcomes.md) · [Updated results video](results/results-walkthrough.mp4) · [Playable video gallery](index.html) · [Detailed results](results/README.md) · [Competition rubric](https://rob550-docs.github.io/docs/botlab/checkpoints/competition.html)
-
-[![Animated competition results recap](results/results-preview.gif)](results/results-walkthrough.mp4)
+[Later physical outcomes](results/competition-outcomes.md) · [Updated results video](results/results-walkthrough.mp4) · [Playable video gallery](index.html) · [Detailed results](results/README.md) · [Competition rubric](https://rob550-docs.github.io/docs/botlab/checkpoints/competition.html)
 
 ### Competition videos
 
@@ -29,13 +24,13 @@ Autonomous mobile robot for SLAM, route tracking, AprilTag patrol, global locali
 
 The playlist page and all ten titles were verified previously. Click any video or open the [playable demonstration gallery](index.html) for embedded players. The YouTube clips remain hosted by YouTube.
 
-### Actual Event 2 map and trajectory
+### Event 2 map and trajectory
 
-| Competition map screenshot (team-supplied) | Actual saved Event 2 reference map |
+| Competition map | Saved Event 2 map for testing|
 | --- | --- |
 | [![Foxglove occupancy and trajectory screenshot](results/event2.webp)](results/event2.webp) | [![Original Level 1 occupancy map](results/event2-reference-map.png)](results/event2-reference-full.png) |
 
-The left image is the actual team-provided Foxglove visualization; review the visible lab endpoint before public publication. The right image is the original real Level 1 occupancy map from the project, cropped and enlarged without redrawing. The MuJoCo Event 2 arena is built from that exact [PGM](software/mbot_ros_labs/sim/worlds/event2.pgm) and [YAML](software/mbot_ros_labs/sim/worlds/event2.yaml) (2 cm resolution). It is not a reconstruction of the later Level 3 screenshot. The [photo-derived arena generator](software/mbot_ros_labs/sim/event2_photo.py) is also retained from the original source.
+The left image is the updated team-provided Foxglove visualization, without the previous server header. The right image is the original real Level 1 occupancy map from the project, cropped and enlarged without redrawing. The MuJoCo Event 2 arena is built from that exact [PGM](software/mbot_ros_labs/sim/worlds/event2.pgm) and [YAML](software/mbot_ros_labs/sim/worlds/event2.yaml) (2 cm resolution). It is not a reconstruction of the later Level 3 screenshot. The [photo-derived arena generator](software/mbot_ros_labs/sim/event2_photo.py) is also retained from the original source.
 
 ### MuJoCo simulations — verified target runs
 
@@ -55,8 +50,6 @@ All four runs recorded zero wall-contact control samples. Accelerated animated p
 Actual **MuJoCo 3.3.7** dynamics and contacts on the supplied arenas, with a separate offline controller. The speed profile deliberately increases simulated drive limits (3.0 m/s, 16 rad/s maximum commands), not the real MBot's rating. Event 1/2 mapping integrates simulated lidar rays using ideal poses, and Event 2 uses a reference-map scout route before scan-to-map recovery and saved-map patrol with ideal relative odometry. Event 2 tags are geometric camera detections rather than image-decoded AprilTags. Event 3 uses ideal crate and robot pose feedback rather than image-decoded control; real Custom48h12 IDs 1–8 are printed on the crate surfaces, and the source marker images were independently decoded with zero Hamming errors. ROS 2/Docker were unavailable, so these are not full-stack ROS/SLAM executions or official scoring runs. The physical competition scores above are separate.
 
 ### Event 3 — AprilTag marker IDs
-
-![Genuine Custom48h12 source images, independently decoded with corresponding numbers](software/simulation_recordings/apriltags/tag-reference.png)
 
 Each matching crate pair uses the same odd/even IDs (1/2, 3/4, 5/6, 7/8). These patterns were generated using the AprilTag 3 library; [marker decode results](software/simulation_recordings/apriltags/verification.json). The mission controller still uses ideal poses. Independent spot checks of rendered frames decoded all eight IDs with zero Hamming errors at least once: [rendered-frame decode results](results/simulations/event3/rendered-tag-decode.json).
 
@@ -81,6 +74,7 @@ These are captioned instructional walkthroughs based on the supplied CAD renders
 <video controls preload="metadata" width="100%" poster="hardware/demos/hardware-cover.png" src="hardware/demos/hardware-assembly.mp4"></video>
 <video controls preload="metadata" width="100%" poster="software/demos/software-cover.png" src="software/demos/software-setup.mp4"></video>
 <video controls preload="metadata" width="100%" src="results/results-walkthrough.mp4"></video>
+
 
 ## Hardware drawings and CAD
 
@@ -140,7 +134,7 @@ Scoring, autonomy conditions and time limits are defined in the [official ROB550
 
 This repository consolidates all five submitted archives. The original project source files, license notices, CAD data, ROS bags and configuration files are retained. The added documentation, walkthroughs and separate offline simulation harness explain their integration without changing the original competition algorithms. See [source inventory and verification](SOURCE_NOTES.md).
 
-Before publishing publicly, review upstream code redistribution permissions, any course-specific restrictions, team/robot identifiers, the lab endpoint in the Foxglove screenshot, configured IPs and recorded data. No repository-wide license is inferred for files that did not supply one.
+Before publishing publicly, review upstream code redistribution permissions, any course-specific restrictions, team/robot identifiers, configured IPs and recorded data.
 
 ### Publish to GitHub
 

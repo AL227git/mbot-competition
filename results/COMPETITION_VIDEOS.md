@@ -23,6 +23,6 @@ The original supplied score row is the source of the scoring results; the later 
 
 ![User-supplied Event 2 Foxglove screenshot showing mapped arena, robot trajectory and topic panel](event2.webp)
 
-The attached screenshot shows a Foxglove 3D view of an occupancy map and robot paths. It is a user-provided artifact, not a new screenshot from the simulated runs; the transform warnings and displayed lab WebSocket endpoint are preserved in the original image. Review or redact the endpoint before publishing publicly.
+The attached screenshot shows a Foxglove 3D view of an occupancy map and robot paths. It is a user-provided artifact, not a new screenshot from the simulated runs; the transform warnings are preserved. The updated screenshot does not display the previous lab WebSocket header.
 
 [Return to results](README.md)
