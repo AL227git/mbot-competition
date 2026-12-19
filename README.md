@@ -62,9 +62,6 @@ Each matching crate pair uses the same odd/even IDs (1/2, 3/4, 5/6, 7/8). These 
 
 These are captioned instructional walkthroughs based on the supplied CAD renders, actual engineering PDF drawings and code structure, not recordings of new robot runs.
 
-<details>
-<summary>Embedded full-length video players (HTML-capable Markdown viewers)</summary>
-
 <video controls preload="metadata" width="100%" poster="results/simulations/event1-speed/thumbnail.png" src="results/simulations/event1-speed/event1-speed-mujoco.mp4"></video>
 <video controls preload="metadata" width="100%" poster="results/simulations/event1-mapping/thumbnail.png" src="results/simulations/event1-mapping/event1-mapping-mujoco.mp4"></video>
 <video controls preload="metadata" width="100%" poster="results/simulations/event2/thumbnail.png" src="results/simulations/event2/event2-mujoco.mp4"></video>
@@ -86,7 +83,6 @@ The dimensioned PNGs are direct full-page 160 dpi rasterizations of the original
 
 ## Hardware and software
 
-<details>
 <summary>Repository layout</summary>
 
 ```text
@@ -108,7 +104,6 @@ mbot-competition/
     ├── mbot_servo_lib/          # Dynamixel control over Pi UART
     └── mbot_ros_labs/           # Competition, SLAM, navigation, simulation, bags
 ```
-</details>
 
 ### Quick start
 
